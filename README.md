@@ -3,7 +3,7 @@
 An embedded Arduino project that reads distance with an **HC-SR04** ultrasonic sensor, drives a **TMB12A05** active buzzer with non-blocking `millis()` timing, and moves a servo motor (`Servo.h`) across distance zones without using `delay()`.
 
 ## Demo Video
-[Watch the project demo](YOUR_VIDEO_LINK_HERE)
+[Watch the project demo](https://drive.google.com/file/d/1ERFgwJb7kPTSpiSBQWpJGvcl_GQNwixl/view?usp=drive_link)
 
 ## How It Works
 - **Non-blocking sensor polling:** `getDistanceCm()` measures distance every `50 ms` (`MeasureTime`) using `millis()` and returns `999` on timeout (`25000 us`) so the main loop never freezes.
